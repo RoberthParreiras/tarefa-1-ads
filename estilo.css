@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #948979;
+}
+
+header {
+    height: 5rem;
+    background-color: #222831;
+}
+
+#header  {
+    margin: .5rem;
+    height: 4rem;
+}
+
+#secao-hero {
+    width: 100%;
+    height: 60rem;
+}
+
+#hero {
+    width: 100%;
+    height: 50%;
+}
+
+h1 {
+    text-align: center;
+}
+
+footer {
+    background-color: #222831;
+    height: 5rem;
+}
+
+p {
+    color: whitesmoke;
+    text-align: center;
+    padding-block: 1.5rem;
+}
